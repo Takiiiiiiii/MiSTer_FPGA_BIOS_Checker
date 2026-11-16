@@ -1,13 +1,13 @@
 # MiSTer FPGA BIOS List
 
-_Generated 2026-11-09 from [ajgowans/BiosDB_MiSTer](https://github.com/ajgowans/BiosDB_MiSTer) @ 2026-11-04_
+_Generated 2026-11-16 from [ajgowans/BiosDB_MiSTer](https://github.com/ajgowans/BiosDB_MiSTer) @ 2026-11-12_
 
 ## Summary
 
-- **86** total entries across **42** cores
-- 86 from BiosDB upstream
+- **103** total entries across **50** cores
+- 103 from BiosDB upstream
 - 0 flagged gap entries (needs community-verified hash)
-- 79 entries have a mirror in [retrobios](https://github.com/Abdess/retrobios) (2nd download source)
+- 86 entries have a mirror in [retrobios](https://github.com/Abdess/retrobios) (2nd download source)
 
 ## How to use
 
@@ -53,6 +53,14 @@ Target directory: `/media/fat/games/AtariLynx/`
 |---|---:|---|---|
 | `boot.rom` | 512 | `fcd403db69f54290b51035d82f835e7b` | [archive.org](https://archive.org/download/mister_bios_db/AtariLynx.zip/boot.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Atari/Lynx/Atari_LYNX_boot.img) |
 
+### BasicMasterL3
+
+Target directory: `/media/fat/games/BasicMasterL3/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot0.rom` | 163,840 | `e2ea99b7b37ab66107231dad9dd2ea30` | [archive.org](https://archive.org/download/mister_bios_db/BasicMasterL3.zip/boot0.rom) |
+
 ### Casio_PV-2000
 
 Target directory: `/media/fat/games/Casio_PV-2000/`
@@ -81,6 +89,15 @@ Target directory: `/media/fat/games/COCO3/`
 | `boot1.rom` | 8,192 | `8cab28f4b7311b8df63c07bb3b59bfd5` | [archive.org](https://archive.org/download/mister_bios_db/CoCo3.zip/boot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Tandy/CoCo/disk11.rom) |
 | `boot2.rom` | 8,192 | `171fb7a5d3b808565295b45c773abaaf` | [archive.org](https://archive.org/download/mister_bios_db/CoCo3.zip/boot2.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Tandy/CoCo/orch90.rom) |
 
+### COSMAC-VIP
+
+Target directory: `/media/fat/games/COSMAC-VIP/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot0.rom` | 512 | `acaa27327d868fded325f212ee97850a` | [archive.org](https://archive.org/download/mister_bios_db/COSMAC-VIP.zip/boot0.rom) |
+| `boot1.rom` | 512 | `0590cecd0fe4fb3ba50e20762b70baa6` | [archive.org](https://archive.org/download/mister_bios_db/COSMAC-VIP.zip/boot1.rom) |
+
 ### CreatiVision
 
 Target directory: `/media/fat/games/CreatiVision/`
@@ -95,8 +112,8 @@ Target directory: `/media/fat/games/FM-7/`
 
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
-| `boot.rom` | 131,072 | `a330817f8f7ced752a7bcc8dfba8fd2e` | [archive.org](https://archive.org/download/mister_bios_db/FM7.zip/boot.rom) |
-| `boot1.rom` | 131,072 | `513893d316e2b45493c6306aca657239` | [archive.org](https://archive.org/download/mister_bios_db/FM7.zip/boot1.rom) |
+| `boot.rom` | 131,072 | `a330817f8f7ced752a7bcc8dfba8fd2e` | [archive.org](https://archive.org/download/mister_bios_db/FM7.zip/boot.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Fujitsu/FM-7/boot.rom) |
+| `boot1.rom` | 131,072 | `513893d316e2b45493c6306aca657239` | [archive.org](https://archive.org/download/mister_bios_db/FM7.zip/boot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Fujitsu/FM-7/boot1.rom) |
 
 ### Gamate
 
@@ -137,6 +154,22 @@ Target directory: `/media/fat/games/GBA/`
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
 | `boot.rom` | 16,384 | `a860e8c0b6d573d191e4ec7db1b1e4f6` | [archive.org](https://archive.org/download/mister_bios_db/GBA.zip/gba_bios.bin)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Nintendo/Game%20Boy%20Advance/GBA_bios.rom) |
+
+### Geneve
+
+Target directory: `/media/fat/games/Geneve/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 655,360 | `5516979f7d7a92996477df6ff7134d90` | [archive.org](https://archive.org/download/mister_bios_db/Geneve.zip/boot.rom) |
+
+### Hyperion
+
+Target directory: `/media/fat/games/Hyperion/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 20,480 | `c080dff07d202b7e2178c65bf710fe90` | [archive.org](https://archive.org/download/mister_bios_db/Hyperion.zip/boot.rom) |
 
 ### Intellivision
 
@@ -204,6 +237,17 @@ Target directory: `/media/fat/games/MSX1/`
 |---|---:|---|---|
 | `boot.rom` | 32,768 | `a0452dbf5ace7d2e49d0a8029efed09a` | [archive.org](https://archive.org/download/mister_bios_db/MSX1.zip/vg8020_basic-bios1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Microsoft/MSX/share/systemroms/vg8020_basic-bios1.rom) |
 
+### MTX512
+
+Target directory: `/media/fat/games/MTX512/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 8,192 | `69573163aba772d60423ceb90832ce95` | [archive.org](https://archive.org/download/mister_bios_db/MTX512.zip/boot.rom) |
+| `boot1.rom` | 8,192 | `7199b5024ed705a3af3e9e06fd069137` | [archive.org](https://archive.org/download/mister_bios_db/MTX512.zip/boot1.rom) |
+| `boot2.rom` | 8,192 | `14ed3cb6e494d01aa320d9d2f1d87ce0` | [archive.org](https://archive.org/download/mister_bios_db/MTX512.zip/boot2.rom) |
+| `boot3.rom` | 24,576 | `c6f33f96f5a08d21ac9b6cbb789452f3` | [archive.org](https://archive.org/download/mister_bios_db/MTX512.zip/boot3.rom) |
+
 ### N64
 
 Target directory: `/media/fat/games/N64/`
@@ -253,13 +297,34 @@ Target directory: `/media/fat/games/NGPC/`
 | `boot0.rom` | 65,536 | `3655aacebb43a963607d4cf821fc1301` | [archive.org](https://archive.org/download/mister_bios_db/NGPC.zip/boot0.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/SNK/Neo%20Geo%20Pocket/SNK%20Neo-Geo%20Pocket%20Color%20BIOS%20%281999%29%28SNK%29%28en-ja%29.bin) |
 | `boot1.rom` | 65,536 | `d87d876c4391935c9d48ef352a3ff02d` | [archive.org](https://archive.org/download/mister_bios_db/NGPC.zip/boot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/SNK/Neo%20Geo%20Pocket/SNK%20Neo-Geo%20Pocket%20BIOS%20%281998%29%28SNK%29%28en-ja%29.bin) |
 
+### PC6001
+
+Target directory: `/media/fat/games/PC6001/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 22,528 | `02b39b00473e217a5163c4175ee1a63f` | [archive.org](https://archive.org/download/mister_bios_db/PC6001.zip/boot.rom) |
+| `boot1.rom` | 98,304 | `13aecb7741c7afbe863bff09d0e6ad84` | [archive.org](https://archive.org/download/mister_bios_db/PC6001.zip/boot1.rom) |
+| `boot2.rom` | 98,304 | `6a34bc93ba9344fb80ca379ccc2c1821` | [archive.org](https://archive.org/download/mister_bios_db/PC6001.zip/boot2.rom) |
+| `boot3.rom` | 147,456 | `b67de64135bbc4f5f3b52a879aec6cfd` | [archive.org](https://archive.org/download/mister_bios_db/PC6001.zip/boot3.rom) |
+
+### PC8001
+
+Target directory: `/media/fat/games/PC8001/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 28,672 | `39cb2aef90f58ffafb4102f2f84a2bda` | [archive.org](https://archive.org/download/mister_bios_db/PC8001.zip/boot.rom) |
+| `boot1.rom` | 163,840 | `5b6a8c13cd5e9cf21221829a2b4b3295` | [archive.org](https://archive.org/download/mister_bios_db/PC8001.zip/boot1.rom) |
+| `boot2.rom` | 262,144 | `9a855f1d4714892c2db501225399d50a` | [archive.org](https://archive.org/download/mister_bios_db/PC8001.zip/boot2.rom) |
+
 ### PC8801
 
 Target directory: `/media/fat/games/PC8801/`
 
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
-| `boot.rom` | 393,216 | `9f3ec09d19a0768f01fdbf2826ed3253` | [archive.org](https://archive.org/download/mister_bios_db/PC88.zip/boot.rom) |
+| `boot.rom` | 393,216 | `9f3ec09d19a0768f01fdbf2826ed3253` | [archive.org](https://archive.org/download/mister_bios_db/PC88.zip/boot.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/NEC/PC-88/boot.rom) |
 
 ### PocketChallengeV2
 
@@ -320,10 +385,10 @@ Target directory: `/media/fat/games/SharpX1/`
 
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
-| `boot.rom` | 36,864 | `a028f990cd1f4dbaa72ed8da771916be` | [archive.org](https://archive.org/download/mister_bios_db/SharpX1.zip/boot.rom) |
-| `boot1.rom` | 8,192 | `ba7285001eed1ba235ed6de199cf4cb5` | [archive.org](https://archive.org/download/mister_bios_db/SharpX1.zip/boot1.rom) |
+| `boot.rom` | 36,864 | `a028f990cd1f4dbaa72ed8da771916be` | [archive.org](https://archive.org/download/mister_bios_db/SharpX1.zip/boot.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sharp/X1/boot.rom) |
+| `boot1.rom` | 8,192 | `ba7285001eed1ba235ed6de199cf4cb5` | [archive.org](https://archive.org/download/mister_bios_db/SharpX1.zip/boot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sharp/X1/boot1.rom) |
 | `boot2.rom` | 4,096 | `eeeea1cd29c6e0e8b094790ae969bfa7` | [archive.org](https://archive.org/download/mister_bios_db/SharpX1.zip/boot2.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sharp/X1/iplrom.x1) |
-| `boot3.rom` | 262,144 | `fd90317193bb20c8045bf6eebc921919` | [archive.org](https://archive.org/download/mister_bios_db/SharpX1.zip/boot3.rom) |
+| `boot3.rom` | 262,144 | `fd90317193bb20c8045bf6eebc921919` | [archive.org](https://archive.org/download/mister_bios_db/SharpX1.zip/boot3.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sharp/X1/boot3.rom) |
 
 ### SNES
 
@@ -332,6 +397,14 @@ Target directory: `/media/fat/games/SNES/`
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
 | `bsx_bios.rom` | 1,048,576 | `96cf17bf589fcbfa6f8de2dc84f19fa2` | [archive.org](https://archive.org/download/mister_bios_db/SNES.zip/BS-X%20BIOS%20%28English%29%20%5BNo%20DRM%5D%20%5B2016%20v1.3%5D.sfc)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Nintendo/SNES/BS-X.bin) |
+
+### SonySMC777
+
+Target directory: `/media/fat/games/SonySMC777/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 160,768 | `c498b19eb3fbee0748819e702fb49634` | [archive.org](https://archive.org/download/mister_bios_db/SonySMC777.zip/boot.rom) |
 
 ### Studio-II
 
@@ -379,7 +452,7 @@ Target directory: `/media/fat/games/VideoBrain/`
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
 | `boot0.rom` | 4,096 | `e1e7f6120eb8e23ca5c63b4246f04f18` | [archive.org](https://archive.org/download/mister_bios_db/VideoBrain.zip/boot0.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/VideoBrain/Family%20Computer/boot.rom) |
-| `boot1.rom` | 2,048 | `41de2bceffb8257930a16e03fc431550` | [archive.org](https://archive.org/download/mister_bios_db/VideoBrain.zip/boot1.rom) |
+| `boot1.rom` | 2,048 | `41de2bceffb8257930a16e03fc431550` | [archive.org](https://archive.org/download/mister_bios_db/VideoBrain.zip/boot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/VideoBrain/Family%20Computer/boot1.rom) |
 
 ### WonderSwan
 

@@ -1,6 +1,6 @@
 #!/bin/sh
 # check_bios.sh - MiSTer BIOS scanner
-# 86 BIOS entries, last updated 2026-11-09
+# 103 BIOS entries, last updated 2026-11-16
 #
 # Checks your MiSTer SD card for missing or mismatched BIOS files
 # and writes a report to /media/fat/bios_report.txt.
@@ -21,6 +21,7 @@ Apple-IIgs|boot.rom|Apple-IIgs/boot.rom|262144|ba89edf2729a28a17cd9e0f7a0ac9a39
 Apple-IIgs|boot1.rom|Apple-IIgs/boot1.rom|131072|20a0334c447cb069a040ae5be1d938df
 Astrocade|boot.rom|Astrocade/boot.rom|8192|7d25a26e5c4841b364cfe6b1735eaf03
 AtariLynx|boot.rom|AtariLynx/boot.rom|512|fcd403db69f54290b51035d82f835e7b
+BasicMasterL3|boot0.rom|BasicMasterL3/boot0.rom|163840|e2ea99b7b37ab66107231dad9dd2ea30
 Casio_PV-2000|boot0.rom|Casio_PV-2000/boot0.rom|16384|558540c5c6f776d88a897f2f3b8fec8f
 CD-i|boot0.rom|CD-i/boot0.rom|524288|ac0d468be366779c9df633be98da250a
 CD-i|boot1.rom|CD-i/boot1.rom|8192|3d20cf7550f1b723158b42a1fd5bac62
@@ -28,6 +29,8 @@ CD-i|boot2.rom|CD-i/boot2.rom|131072|9694c466f9b65c1990a81b7a6280546b
 COCO3|boot0.rom|COCO3/boot0.rom|32768|7233c6c429f3ce1c7392f28a933e0b6f
 COCO3|boot1.rom|COCO3/boot1.rom|8192|8cab28f4b7311b8df63c07bb3b59bfd5
 COCO3|boot2.rom|COCO3/boot2.rom|8192|171fb7a5d3b808565295b45c773abaaf
+COSMAC-VIP|boot0.rom|COSMAC-VIP/boot0.rom|512|acaa27327d868fded325f212ee97850a
+COSMAC-VIP|boot1.rom|COSMAC-VIP/boot1.rom|512|0590cecd0fe4fb3ba50e20762b70baa6
 CreatiVision|boot.rom|CreatiVision/boot.rom|16384|4dfadfb1158f84e2df2b85b13f303986
 FM-7|boot.rom|FM-7/boot.rom|131072|a330817f8f7ced752a7bcc8dfba8fd2e
 FM-7|boot1.rom|FM-7/boot1.rom|131072|513893d316e2b45493c6306aca657239
@@ -36,6 +39,8 @@ GAMEBOY|boot1.rom|GAMEBOY/boot1.rom|2304|dbfce9db9deaa2567f6a84fde55f9680
 GameCom|boot.rom|GameCom/boot.rom|262144|3f2178d717dd309ed7424d49ef92987f
 GameKing|boot.rom|GameKing/boot.rom|524288|1c7e3cb2df4af8ce3eff187c4155d1a7
 GBA|boot.rom|GBA/boot.rom|16384|a860e8c0b6d573d191e4ec7db1b1e4f6
+Geneve|boot.rom|Geneve/boot.rom|655360|5516979f7d7a92996477df6ff7134d90
+Hyperion|boot.rom|Hyperion/boot.rom|20480|c080dff07d202b7e2178c65bf710fe90
 Intellivision|boot0.rom|Intellivision/boot0.rom|8192|62e761035cb657903761800f4437b8af
 Intellivision|boot1.rom|Intellivision/boot1.rom|2048|0cd5946c6473e42e8e4c2137785e427f
 Intellivision|boot2.rom|Intellivision/boot2.rom|2048|d5530f74681ec6e0f282dab42e6b1c5f
@@ -53,6 +58,10 @@ MegaCD|cd_bios.rom|MegaCD/Europe/cd_bios.rom|131072|9b562ebf2d095bf1dabadbc1881f
 MegaCD|cd_bios.rom|MegaCD/Japan/cd_bios.rom|131072|683a8a9e273662561172468dfa2858eb
 MegaCD|cd_bios.rom|MegaCD/USA/cd_bios.rom|131072|310a9081d2edf2d316ab38813136725e
 MSX1|boot.rom|MSX1/boot.rom|32768|a0452dbf5ace7d2e49d0a8029efed09a
+MTX512|boot.rom|MTX512/boot.rom|8192|69573163aba772d60423ceb90832ce95
+MTX512|boot1.rom|MTX512/boot1.rom|8192|7199b5024ed705a3af3e9e06fd069137
+MTX512|boot2.rom|MTX512/boot2.rom|8192|14ed3cb6e494d01aa320d9d2f1d87ce0
+MTX512|boot3.rom|MTX512/boot3.rom|24576|c6f33f96f5a08d21ac9b6cbb789452f3
 N64|boot.rom|N64/boot.rom|1984|5c124e7948ada85da603a522782940d0
 N64|boot1.rom|N64/boot1.rom|1984|d4232dc935cad0650ac2664d52281f3a
 N64|boot3.rom|N64/boot3.rom|4194304|8d3d9f294b6e174bc7b1d2fd1c727530
@@ -67,6 +76,13 @@ NeoGeo-CD|top-sp1.bin|NeoGeo-CD/top-sp1.bin|524288|122aee210324c72e8a11116e6ef9c
 NES|boot0.rom|NES/boot0.rom|8192|ca30b50f880eb660a320674ed365ef7a
 NGPC|boot0.rom|NGPC/boot0.rom|65536|3655aacebb43a963607d4cf821fc1301
 NGPC|boot1.rom|NGPC/boot1.rom|65536|d87d876c4391935c9d48ef352a3ff02d
+PC6001|boot.rom|PC6001/boot.rom|22528|02b39b00473e217a5163c4175ee1a63f
+PC6001|boot1.rom|PC6001/boot1.rom|98304|13aecb7741c7afbe863bff09d0e6ad84
+PC6001|boot2.rom|PC6001/boot2.rom|98304|6a34bc93ba9344fb80ca379ccc2c1821
+PC6001|boot3.rom|PC6001/boot3.rom|147456|b67de64135bbc4f5f3b52a879aec6cfd
+PC8001|boot.rom|PC8001/boot.rom|28672|39cb2aef90f58ffafb4102f2f84a2bda
+PC8001|boot1.rom|PC8001/boot1.rom|163840|5b6a8c13cd5e9cf21221829a2b4b3295
+PC8001|boot2.rom|PC8001/boot2.rom|262144|9a855f1d4714892c2db501225399d50a
 PC8801|boot.rom|PC8801/boot.rom|393216|9f3ec09d19a0768f01fdbf2826ed3253
 PocketChallengeV2|boot.rom|PocketChallengeV2/boot.rom|4096|54b915694731cc22e07d3fb8a00ee2db
 PocketChallengeV2|boot1.rom|PocketChallengeV2/boot1.rom|8192|880893bd5a7d53fff826bd76a83d566e
@@ -84,6 +100,7 @@ SharpX1|boot1.rom|SharpX1/boot1.rom|8192|ba7285001eed1ba235ed6de199cf4cb5
 SharpX1|boot2.rom|SharpX1/boot2.rom|4096|eeeea1cd29c6e0e8b094790ae969bfa7
 SharpX1|boot3.rom|SharpX1/boot3.rom|262144|fd90317193bb20c8045bf6eebc921919
 SNES|bsx_bios.rom|SNES/bsx_bios.rom|1048576|96cf17bf589fcbfa6f8de2dc84f19fa2
+SonySMC777|boot.rom|SonySMC777/boot.rom|160768|c498b19eb3fbee0748819e702fb49634
 Studio-II|boot0.rom|Studio-II/boot0.rom|2048|b37205bf19b197682f00619d05da194b
 Studio-II|boot1.rom|Studio-II/boot1.rom|4096|a6b94e449bc9ec58a30e1f75d590c558
 Studio-II|boot2.rom|Studio-II/boot2.rom|4096|849a484aa4b2784ece5c35c39d9d51a8

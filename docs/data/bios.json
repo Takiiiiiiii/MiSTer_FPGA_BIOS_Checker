@@ -97,6 +97,20 @@
       "retrobios_name": "Atari_LYNX_boot.img"
     },
     {
+      "core": "BasicMasterL3",
+      "filename": "boot0.rom",
+      "target_path": "games/BasicMasterL3/boot0.rom",
+      "size": 163840,
+      "md5": "e2ea99b7b37ab66107231dad9dd2ea30",
+      "url": "https://archive.org/download/mister_bios_db/BasicMasterL3.zip/boot0.rom",
+      "tags": [
+        "basicmasterl3"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
       "core": "Casio_PV-2000",
       "filename": "boot0.rom",
       "target_path": "games/Casio_PV-2000/boot0.rom",
@@ -209,6 +223,34 @@
       "retrobios_name": "orch90.rom"
     },
     {
+      "core": "COSMAC-VIP",
+      "filename": "boot0.rom",
+      "target_path": "games/COSMAC-VIP/boot0.rom",
+      "size": 512,
+      "md5": "acaa27327d868fded325f212ee97850a",
+      "url": "https://archive.org/download/mister_bios_db/COSMAC-VIP.zip/boot0.rom",
+      "tags": [
+        "cosmacvip"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "COSMAC-VIP",
+      "filename": "boot1.rom",
+      "target_path": "games/COSMAC-VIP/boot1.rom",
+      "size": 512,
+      "md5": "0590cecd0fe4fb3ba50e20762b70baa6",
+      "url": "https://archive.org/download/mister_bios_db/COSMAC-VIP.zip/boot1.rom",
+      "tags": [
+        "cosmacvip"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
       "core": "CreatiVision",
       "filename": "boot.rom",
       "target_path": "games/CreatiVision/boot.rom",
@@ -236,7 +278,9 @@
       ],
       "source": "biosdb",
       "notes": "",
-      "status": "catalog"
+      "status": "catalog",
+      "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Fujitsu/FM-7/boot.rom",
+      "retrobios_name": "boot.rom"
     },
     {
       "core": "FM-7",
@@ -250,7 +294,9 @@
       ],
       "source": "biosdb",
       "notes": "",
-      "status": "catalog"
+      "status": "catalog",
+      "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Fujitsu/FM-7/boot1.rom",
+      "retrobios_name": "boot1.rom"
     },
     {
       "core": "Gamate",
@@ -331,6 +377,34 @@
       "status": "catalog",
       "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Nintendo/Game%20Boy%20Advance/GBA_bios.rom",
       "retrobios_name": "GBA_bios.rom"
+    },
+    {
+      "core": "Geneve",
+      "filename": "boot.rom",
+      "target_path": "games/Geneve/boot.rom",
+      "size": 655360,
+      "md5": "5516979f7d7a92996477df6ff7134d90",
+      "url": "https://archive.org/download/mister_bios_db/Geneve.zip/boot.rom",
+      "tags": [
+        "geneve"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "Hyperion",
+      "filename": "boot.rom",
+      "target_path": "games/Hyperion/boot.rom",
+      "size": 20480,
+      "md5": "c080dff07d202b7e2178c65bf710fe90",
+      "url": "https://archive.org/download/mister_bios_db/Hyperion.zip/boot.rom",
+      "tags": [
+        "hyperion"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
     },
     {
       "core": "Intellivision",
@@ -608,6 +682,62 @@
       "retrobios_name": "vg8020_basic-bios1.rom"
     },
     {
+      "core": "MTX512",
+      "filename": "boot.rom",
+      "target_path": "games/MTX512/boot.rom",
+      "size": 8192,
+      "md5": "69573163aba772d60423ceb90832ce95",
+      "url": "https://archive.org/download/mister_bios_db/MTX512.zip/boot.rom",
+      "tags": [
+        "mtx512"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "MTX512",
+      "filename": "boot1.rom",
+      "target_path": "games/MTX512/boot1.rom",
+      "size": 8192,
+      "md5": "7199b5024ed705a3af3e9e06fd069137",
+      "url": "https://archive.org/download/mister_bios_db/MTX512.zip/boot1.rom",
+      "tags": [
+        "mtx512"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "MTX512",
+      "filename": "boot2.rom",
+      "target_path": "games/MTX512/boot2.rom",
+      "size": 8192,
+      "md5": "14ed3cb6e494d01aa320d9d2f1d87ce0",
+      "url": "https://archive.org/download/mister_bios_db/MTX512.zip/boot2.rom",
+      "tags": [
+        "mtx512"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "MTX512",
+      "filename": "boot3.rom",
+      "target_path": "games/MTX512/boot3.rom",
+      "size": 24576,
+      "md5": "c6f33f96f5a08d21ac9b6cbb789452f3",
+      "url": "https://archive.org/download/mister_bios_db/MTX512.zip/boot3.rom",
+      "tags": [
+        "mtx512"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
       "core": "N64",
       "filename": "boot.rom",
       "target_path": "games/N64/boot.rom",
@@ -832,6 +962,104 @@
       "retrobios_name": "SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin"
     },
     {
+      "core": "PC6001",
+      "filename": "boot.rom",
+      "target_path": "games/PC6001/boot.rom",
+      "size": 22528,
+      "md5": "02b39b00473e217a5163c4175ee1a63f",
+      "url": "https://archive.org/download/mister_bios_db/PC6001.zip/boot.rom",
+      "tags": [
+        "pc6001"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "PC6001",
+      "filename": "boot1.rom",
+      "target_path": "games/PC6001/boot1.rom",
+      "size": 98304,
+      "md5": "13aecb7741c7afbe863bff09d0e6ad84",
+      "url": "https://archive.org/download/mister_bios_db/PC6001.zip/boot1.rom",
+      "tags": [
+        "pc6001"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "PC6001",
+      "filename": "boot2.rom",
+      "target_path": "games/PC6001/boot2.rom",
+      "size": 98304,
+      "md5": "6a34bc93ba9344fb80ca379ccc2c1821",
+      "url": "https://archive.org/download/mister_bios_db/PC6001.zip/boot2.rom",
+      "tags": [
+        "pc6001"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "PC6001",
+      "filename": "boot3.rom",
+      "target_path": "games/PC6001/boot3.rom",
+      "size": 147456,
+      "md5": "b67de64135bbc4f5f3b52a879aec6cfd",
+      "url": "https://archive.org/download/mister_bios_db/PC6001.zip/boot3.rom",
+      "tags": [
+        "pc6001"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "PC8001",
+      "filename": "boot.rom",
+      "target_path": "games/PC8001/boot.rom",
+      "size": 28672,
+      "md5": "39cb2aef90f58ffafb4102f2f84a2bda",
+      "url": "https://archive.org/download/mister_bios_db/PC8001.zip/boot.rom",
+      "tags": [
+        "pc8001"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "PC8001",
+      "filename": "boot1.rom",
+      "target_path": "games/PC8001/boot1.rom",
+      "size": 163840,
+      "md5": "5b6a8c13cd5e9cf21221829a2b4b3295",
+      "url": "https://archive.org/download/mister_bios_db/PC8001.zip/boot1.rom",
+      "tags": [
+        "pc8001"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "PC8001",
+      "filename": "boot2.rom",
+      "target_path": "games/PC8001/boot2.rom",
+      "size": 262144,
+      "md5": "9a855f1d4714892c2db501225399d50a",
+      "url": "https://archive.org/download/mister_bios_db/PC8001.zip/boot2.rom",
+      "tags": [
+        "pc8001"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
       "core": "PC8801",
       "filename": "boot.rom",
       "target_path": "games/PC8801/boot.rom",
@@ -843,7 +1071,9 @@
       ],
       "source": "biosdb",
       "notes": "",
-      "status": "catalog"
+      "status": "catalog",
+      "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/NEC/PC-88/boot.rom",
+      "retrobios_name": "boot.rom"
     },
     {
       "core": "PocketChallengeV2",
@@ -1033,7 +1263,9 @@
       ],
       "source": "biosdb",
       "notes": "",
-      "status": "catalog"
+      "status": "catalog",
+      "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sharp/X1/boot.rom",
+      "retrobios_name": "boot.rom"
     },
     {
       "core": "SharpX1",
@@ -1047,7 +1279,9 @@
       ],
       "source": "biosdb",
       "notes": "",
-      "status": "catalog"
+      "status": "catalog",
+      "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sharp/X1/boot1.rom",
+      "retrobios_name": "boot1.rom"
     },
     {
       "core": "SharpX1",
@@ -1077,7 +1311,9 @@
       ],
       "source": "biosdb",
       "notes": "",
-      "status": "catalog"
+      "status": "catalog",
+      "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sharp/X1/boot3.rom",
+      "retrobios_name": "boot3.rom"
     },
     {
       "core": "SNES",
@@ -1094,6 +1330,20 @@
       "status": "catalog",
       "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Nintendo/SNES/BS-X.bin",
       "retrobios_name": "BS-X.bin"
+    },
+    {
+      "core": "SonySMC777",
+      "filename": "boot.rom",
+      "target_path": "games/SonySMC777/boot.rom",
+      "size": 160768,
+      "md5": "c498b19eb3fbee0748819e702fb49634",
+      "url": "https://archive.org/download/mister_bios_db/SonySMC777.zip/boot.rom",
+      "tags": [
+        "sonysmc777"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
     },
     {
       "core": "Studio-II",
@@ -1299,7 +1549,9 @@
       ],
       "source": "biosdb",
       "notes": "",
-      "status": "catalog"
+      "status": "catalog",
+      "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/VideoBrain/Family%20Computer/boot1.rom",
+      "retrobios_name": "boot1.rom"
     },
     {
       "core": "WonderSwan",
