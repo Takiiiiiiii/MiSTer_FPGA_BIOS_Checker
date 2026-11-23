@@ -1,6 +1,6 @@
 #!/bin/sh
 # check_bios.sh - MiSTer BIOS scanner
-# 103 BIOS entries, last updated 2026-11-16
+# 117 BIOS entries, last updated 2026-11-23
 #
 # Checks your MiSTer SD card for missing or mismatched BIOS files
 # and writes a report to /media/fat/bios_report.txt.
@@ -40,6 +40,10 @@ GameCom|boot.rom|GameCom/boot.rom|262144|3f2178d717dd309ed7424d49ef92987f
 GameKing|boot.rom|GameKing/boot.rom|524288|1c7e3cb2df4af8ce3eff187c4155d1a7
 GBA|boot.rom|GBA/boot.rom|16384|a860e8c0b6d573d191e4ec7db1b1e4f6
 Geneve|boot.rom|Geneve/boot.rom|655360|5516979f7d7a92996477df6ff7134d90
+HP9K385|boot0.rom|HP9K385/boot0.rom|131072|10f0c799ea37f6234d844cd18fa51c30
+HP9K385|boot1.rom|HP9K385/boot1.rom|32768|7dc57481e2a6c776db325f55cbac81c6
+HP9K385|boot2.rom|HP9K385/boot2.rom|2048|ac077ce26051c558c57f09dbd204f878
+HP9K715|boot.rom|HP9K715/boot.rom|258728|c11dd65c6ecb716f70021583d080d83c
 Hyperion|boot.rom|Hyperion/boot.rom|20480|c080dff07d202b7e2178c65bf710fe90
 Intellivision|boot0.rom|Intellivision/boot0.rom|8192|62e761035cb657903761800f4437b8af
 Intellivision|boot1.rom|Intellivision/boot1.rom|2048|0cd5946c6473e42e8e4c2137785e427f
@@ -51,6 +55,7 @@ Jaguar|boot1.rom|Jaguar/boot1.rom|262144|18f0741bdb8bb9b6bb99393cb90426a2
 Jaguar|boot2.rom|Jaguar/boot2.rom|131072|4af00f1c26898cf04585e1693d25faba
 Loopy|boot0.rom|Loopy/boot0.rom|32768|d527e3ed1bf9bd0661154c202a65c5bd
 Loopy|boot1.rom|Loopy/boot1.rom|524288|c0f1c899c9ca098663d046d60779711d
+MacLC|boot0.rom|MacLC/boot0.rom|524288|d873ea4ccdede773660787d9261ff267
 Marty|mrom.m36|Marty/mrom.m36|2097152|2ea2d6e18a6ec4cae998be5599fa69de
 Marty|mrom.m37|Marty/mrom.m37|2097152|609d6356ac4b950238339772199266ce
 MegaCD|boot.rom|MegaCD/boot.rom|131072|14db9657bbaa6fbb9249752424dc0ce4
@@ -76,6 +81,9 @@ NeoGeo-CD|top-sp1.bin|NeoGeo-CD/top-sp1.bin|524288|122aee210324c72e8a11116e6ef9c
 NES|boot0.rom|NES/boot0.rom|8192|ca30b50f880eb660a320674ed365ef7a
 NGPC|boot0.rom|NGPC/boot0.rom|65536|3655aacebb43a963607d4cf821fc1301
 NGPC|boot1.rom|NGPC/boot1.rom|65536|d87d876c4391935c9d48ef352a3ff02d
+Pasopia7|boot.rom|Pasopia7/boot.rom|53248|a6f6ec3e507e4058baf54bce4fdb37f5
+Pasopia7|boot1.rom|Pasopia7/boot1.rom|34816|8868938d294bdbf9cf482d447fe352da
+Pasopia7|boot2.rom|Pasopia7/boot2.rom|131072|00d4413007d66b30941245ceeff9dccd
 PC6001|boot.rom|PC6001/boot.rom|22528|02b39b00473e217a5163c4175ee1a63f
 PC6001|boot1.rom|PC6001/boot1.rom|98304|13aecb7741c7afbe863bff09d0e6ad84
 PC6001|boot2.rom|PC6001/boot2.rom|98304|6a34bc93ba9344fb80ca379ccc2c1821
@@ -84,6 +92,7 @@ PC8001|boot.rom|PC8001/boot.rom|28672|39cb2aef90f58ffafb4102f2f84a2bda
 PC8001|boot1.rom|PC8001/boot1.rom|163840|5b6a8c13cd5e9cf21221829a2b4b3295
 PC8001|boot2.rom|PC8001/boot2.rom|262144|9a855f1d4714892c2db501225399d50a
 PC8801|boot.rom|PC8801/boot.rom|393216|9f3ec09d19a0768f01fdbf2826ed3253
+Pippin|boot.rom|Pippin/boot.rom|4194304|a52528e9ce8c35df485ebaa8000bfc93
 PocketChallengeV2|boot.rom|PocketChallengeV2/boot.rom|4096|54b915694731cc22e07d3fb8a00ee2db
 PocketChallengeV2|boot1.rom|PocketChallengeV2/boot1.rom|8192|880893bd5a7d53fff826bd76a83d566e
 PokemonMini|boot.rom|PokemonMini/boot.rom|4096|1e4fb124a3a886865acb574f388c803d
@@ -92,6 +101,8 @@ PSX|boot1.rom|PSX/boot1.rom|524288|8e4c14f567745eff2f0408c8129f72a6
 PSX|boot2.rom|PSX/boot2.rom|524288|b9d9a0286c33dc6b7237bb13cd46fdee
 PSX|sbi.zip|PSX/sbi.zip|218953|706d60ab2dfdbfdd53be2069cb85a1fe
 Saturn|boot.rom|Saturn/boot.rom|524288|0306c0e408d6682dd2d86324bd4ac661
+SC3000|boot0.rom|SC3000/boot0.rom|8192|561b362f9aa4cbcb240461abf83c2e0d
+SC3000|boot1.rom|SC3000/boot1.rom|16384|cba9c69675bb921aa07050fd2a2dbecb
 SCV|boot.rom|SCV/boot.rom|6144|b596975be2e0360232bbeb1e492ab873
 SGB|Super Game Boy 2.sfc|SGB/Super Game Boy 2.sfc|524288|8ecd73eb4edf7ed7e81aef1be80031d5
 SGB|Super Game Boy.sfc|SGB/Super Game Boy.sfc|262144|b15ddb15721c657d82c5bab6db982ee9
@@ -110,8 +121,11 @@ Studio-II|openstudio2.bin|Studio-II/openstudio2.bin|2048|000d3330df9fcf05a009fd4
 SuperAcan|boot0.rom|SuperAcan/boot0.rom|4096|53c4343e062bb3b337370bbb58e64d16
 SuperAcan|boot1.rom|SuperAcan/boot1.rom|8192|c5bab9c8148578cda8a7bc6098e7fb52
 SuperAcan|boot2.rom|SuperAcan/boot2.rom|8192|3938e12dae1845046b3f2fa023a6a56a
+SVI328|boot.rom|SVI328/boot.rom|32768|352f054ab09605070bdff49d73f335cc
+SVI328|boot1.rom|SVI328/boot1.rom|4096|82f7bc9c08f43db1d79bcb565a0de12b
 TGFX16-CD|cd_bios.rom|TGFX16-CD/cd_bios.rom|262144|98d43a097a165b03df170fd5c2ad2c2f
 TI-99_4A|boot0.rom|TI-99_4A/boot0.rom|196608|a75bb208176c0aed1b6a04b2dcf4770c
+VG5000|boot.rom|VG5000/boot.rom|16384|3ae782f831cd4501215c70c8aaa5fea2
 VideoBrain|boot0.rom|VideoBrain/boot0.rom|4096|e1e7f6120eb8e23ca5c63b4246f04f18
 VideoBrain|boot1.rom|VideoBrain/boot1.rom|2048|41de2bceffb8257930a16e03fc431550
 WonderSwan|boot.rom|WonderSwan/boot.rom|4096|54b915694731cc22e07d3fb8a00ee2db

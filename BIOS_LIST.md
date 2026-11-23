@@ -1,13 +1,13 @@
 # MiSTer FPGA BIOS List
 
-_Generated 2026-11-16 from [ajgowans/BiosDB_MiSTer](https://github.com/ajgowans/BiosDB_MiSTer) @ 2026-11-12_
+_Generated 2026-11-23 from [ajgowans/BiosDB_MiSTer](https://github.com/ajgowans/BiosDB_MiSTer) @ 2026-11-23_
 
 ## Summary
 
-- **103** total entries across **50** cores
-- 103 from BiosDB upstream
+- **117** total entries across **58** cores
+- 117 from BiosDB upstream
 - 0 flagged gap entries (needs community-verified hash)
-- 86 entries have a mirror in [retrobios](https://github.com/Abdess/retrobios) (2nd download source)
+- 89 entries have a mirror in [retrobios](https://github.com/Abdess/retrobios) (2nd download source)
 
 ## How to use
 
@@ -163,6 +163,24 @@ Target directory: `/media/fat/games/Geneve/`
 |---|---:|---|---|
 | `boot.rom` | 655,360 | `5516979f7d7a92996477df6ff7134d90` | [archive.org](https://archive.org/download/mister_bios_db/Geneve.zip/boot.rom) |
 
+### HP9K385
+
+Target directory: `/media/fat/games/HP9K385/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot0.rom` | 131,072 | `10f0c799ea37f6234d844cd18fa51c30` | [archive.org](https://archive.org/download/mister_bios_db/HP9K385.zip/HP9K385%2Fboot0.rom) |
+| `boot1.rom` | 32,768 | `7dc57481e2a6c776db325f55cbac81c6` | [archive.org](https://archive.org/download/mister_bios_db/HP9K385.zip/HP9K385%2Fboot1.rom) |
+| `boot2.rom` | 2,048 | `ac077ce26051c558c57f09dbd204f878` | [archive.org](https://archive.org/download/mister_bios_db/HP9K385.zip/HP9K385%2Fboot2.rom) |
+
+### HP9K715
+
+Target directory: `/media/fat/games/HP9K715/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 258,728 | `c11dd65c6ecb716f70021583d080d83c` | [archive.org](https://archive.org/download/mister_bios_db/HP9K715.zip/HP9K715%2Fboot.rom) |
+
 ### Hyperion
 
 Target directory: `/media/fat/games/Hyperion/`
@@ -208,6 +226,14 @@ Target directory: `/media/fat/games/Loopy/`
 |---|---:|---|---|
 | `boot0.rom` | 32,768 | `d527e3ed1bf9bd0661154c202a65c5bd` | [archive.org](https://archive.org/download/mister_bios_db/CasioLoopy.zip/boot0.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Casio/Loopy/boot0.rom) |
 | `boot1.rom` | 524,288 | `c0f1c899c9ca098663d046d60779711d` | [archive.org](https://archive.org/download/mister_bios_db/CasioLoopy.zip/boot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Casio/Loopy/boot1.rom) |
+
+### MacLC
+
+Target directory: `/media/fat/games/MacLC/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot0.rom` | 524,288 | `d873ea4ccdede773660787d9261ff267` | [archive.org](https://archive.org/download/mister_bios_db/MacLC.zip/MacLC%2Fboot0.rom) |
 
 ### Marty
 
@@ -297,6 +323,16 @@ Target directory: `/media/fat/games/NGPC/`
 | `boot0.rom` | 65,536 | `3655aacebb43a963607d4cf821fc1301` | [archive.org](https://archive.org/download/mister_bios_db/NGPC.zip/boot0.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/SNK/Neo%20Geo%20Pocket/SNK%20Neo-Geo%20Pocket%20Color%20BIOS%20%281999%29%28SNK%29%28en-ja%29.bin) |
 | `boot1.rom` | 65,536 | `d87d876c4391935c9d48ef352a3ff02d` | [archive.org](https://archive.org/download/mister_bios_db/NGPC.zip/boot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/SNK/Neo%20Geo%20Pocket/SNK%20Neo-Geo%20Pocket%20BIOS%20%281998%29%28SNK%29%28en-ja%29.bin) |
 
+### Pasopia7
+
+Target directory: `/media/fat/games/Pasopia7/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 53,248 | `a6f6ec3e507e4058baf54bce4fdb37f5` | [archive.org](https://archive.org/download/mister_bios_db/Pasopia7.zip/boot.rom) |
+| `boot1.rom` | 34,816 | `8868938d294bdbf9cf482d447fe352da` | [archive.org](https://archive.org/download/mister_bios_db/Pasopia7.zip/boot1.rom) |
+| `boot2.rom` | 131,072 | `00d4413007d66b30941245ceeff9dccd` | [archive.org](https://archive.org/download/mister_bios_db/Pasopia7.zip/boot2.rom) |
+
 ### PC6001
 
 Target directory: `/media/fat/games/PC6001/`
@@ -325,6 +361,14 @@ Target directory: `/media/fat/games/PC8801/`
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
 | `boot.rom` | 393,216 | `9f3ec09d19a0768f01fdbf2826ed3253` | [archive.org](https://archive.org/download/mister_bios_db/PC88.zip/boot.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/NEC/PC-88/boot.rom) |
+
+### Pippin
+
+Target directory: `/media/fat/games/Pippin/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 4,194,304 | `a52528e9ce8c35df485ebaa8000bfc93` | [archive.org](https://archive.org/download/mister_bios_db/Pippin.zip/boot.rom) |
 
 ### PocketChallengeV2
 
@@ -361,6 +405,15 @@ Target directory: `/media/fat/games/Saturn/`
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
 | `boot.rom` | 524,288 | `0306c0e408d6682dd2d86324bd4ac661` | [archive.org](https://archive.org/download/mister_bios_db/Saturn.zip/Saturn%2FBios%20GameNavi%20HiSaturn%201.03.bin)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sega/Saturn/.variants/hisaturn_v103.bin) |
+
+### SC3000
+
+Target directory: `/media/fat/games/SC3000/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot0.rom` | 8,192 | `561b362f9aa4cbcb240461abf83c2e0d` | [archive.org](https://archive.org/download/mister_bios_db/SC3000.zip/boot0.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sega/SF-7000/sf7000.rom) |
+| `boot1.rom` | 16,384 | `cba9c69675bb921aa07050fd2a2dbecb` | [archive.org](https://archive.org/download/mister_bios_db/SC3000.zip/boot1.rom) |
 
 ### SCV
 
@@ -429,6 +482,15 @@ Target directory: `/media/fat/games/SuperAcan/`
 | `boot1.rom` | 8,192 | `c5bab9c8148578cda8a7bc6098e7fb52` | [archive.org](https://archive.org/download/mister_bios_db/SuperAcan.zip/BIOS%2Finternal_6502_1.bin)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Funtech/Super%20A%27Can/boot1.rom) |
 | `boot2.rom` | 8,192 | `3938e12dae1845046b3f2fa023a6a56a` | [archive.org](https://archive.org/download/mister_bios_db/SuperAcan.zip/BIOS%2Finternal_6502_2.bin)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Funtech/Super%20A%27Can/boot2.rom) |
 
+### SVI328
+
+Target directory: `/media/fat/games/SVI328/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 32,768 | `352f054ab09605070bdff49d73f335cc` | [archive.org](https://archive.org/download/mister_bios_db/SVI328.zip/SVI328%2Fboot.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Microsoft/MSX/openmsx/svi-3x8_v111.rom) |
+| `boot1.rom` | 4,096 | `82f7bc9c08f43db1d79bcb565a0de12b` | [archive.org](https://archive.org/download/mister_bios_db/SVI328.zip/SVI328%2Fboot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Microsoft/MSX/SVI%20-%20Spectravideo%20SVI-328%2080%20Column/svi806.rom) |
+
 ### TGFX16-CD
 
 Target directory: `/media/fat/games/TGFX16-CD/`
@@ -444,6 +506,14 @@ Target directory: `/media/fat/games/TI-99_4A/`
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
 | `boot0.rom` | 196,608 | `a75bb208176c0aed1b6a04b2dcf4770c` | [archive.org](https://archive.org/download/mister_bios_db/TI-99_4A.zip/boot0.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Texas%20Instruments/TI-99/boot0.rom) |
+
+### VG5000
+
+Target directory: `/media/fat/games/VG5000/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 16,384 | `3ae782f831cd4501215c70c8aaa5fea2` | [archive.org](https://archive.org/download/mister_bios_db/VG5000.zip/boot.rom) |
 
 ### VideoBrain
 
