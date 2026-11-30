@@ -286,17 +286,15 @@
       "core": "FM-7",
       "filename": "boot1.rom",
       "target_path": "games/FM-7/boot1.rom",
-      "size": 131072,
-      "md5": "513893d316e2b45493c6306aca657239",
+      "size": 196608,
+      "md5": "ca6ec60febc9003eb079923bea694d02",
       "url": "https://archive.org/download/mister_bios_db/FM7.zip/boot1.rom",
       "tags": [
         "fm7"
       ],
       "source": "biosdb",
       "notes": "",
-      "status": "catalog",
-      "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Fujitsu/FM-7/boot1.rom",
-      "retrobios_name": "boot1.rom"
+      "status": "catalog"
     },
     {
       "core": "Gamate",
@@ -589,6 +587,20 @@
       "status": "catalog",
       "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Atari/Jaguar/boot2.rom",
       "retrobios_name": "boot2.rom"
+    },
+    {
+      "core": "Laser500",
+      "filename": "boot.rom",
+      "target_path": "games/Laser500/boot.rom",
+      "size": 32768,
+      "md5": "9d5ee22527ff1a845214761d31a3b89a",
+      "url": "https://archive.org/download/mister_bios_db/Laser500.zip/boot.rom",
+      "tags": [
+        "laser500"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
     },
     {
       "core": "Loopy",
@@ -1032,6 +1044,34 @@
       "retrobios_name": "SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin"
     },
     {
+      "core": "P2000T",
+      "filename": "boot0.rom",
+      "target_path": "games/P2000T/boot0.rom",
+      "size": 4096,
+      "md5": "2a9c5b22537738b66f4e619734318c15",
+      "url": "https://archive.org/download/mister_bios_db/P2000T.zip/boot0.rom",
+      "tags": [
+        "p2000t"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "P2000T",
+      "filename": "boot1.rom",
+      "target_path": "games/P2000T/boot1.rom",
+      "size": 16384,
+      "md5": "2191811aa64f8e7f273ce0f462374728",
+      "url": "https://archive.org/download/mister_bios_db/P2000T.zip/boot1.rom",
+      "tags": [
+        "p2000t"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
       "core": "Pasopia7",
       "filename": "boot.rom",
       "target_path": "games/Pasopia7/boot.rom",
@@ -1188,6 +1228,20 @@
       "retrobios_name": "boot.rom"
     },
     {
+      "core": "PCFX",
+      "filename": "boot.rom",
+      "target_path": "games/PCFX/boot.rom",
+      "size": 1048576,
+      "md5": "8eedd3db0d1a3ba496d8f4ce3433bc63",
+      "url": "https://archive.org/download/mister_bios_db/PCFX.zip/boot.rom",
+      "tags": [
+        "pcfx"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
       "core": "Pippin",
       "filename": "boot.rom",
       "target_path": "games/Pippin/boot.rom",
@@ -1326,8 +1380,8 @@
       "source": "biosdb",
       "notes": "",
       "status": "catalog",
-      "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sega/Saturn/.variants/hisaturn_v103.bin",
-      "retrobios_name": "hisaturn_v103.bin"
+      "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sega/Saturn/.variants/hisaturn_v103.bin.0306c0e4",
+      "retrobios_name": "hisaturn_v103.bin.0306c0e4"
     },
     {
       "core": "SC3000",

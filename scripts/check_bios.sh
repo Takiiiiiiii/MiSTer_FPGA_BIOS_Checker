@@ -1,6 +1,6 @@
 #!/bin/sh
 # check_bios.sh - MiSTer BIOS scanner
-# 117 BIOS entries, last updated 2026-11-23
+# 121 BIOS entries, last updated 2026-11-30
 #
 # Checks your MiSTer SD card for missing or mismatched BIOS files
 # and writes a report to /media/fat/bios_report.txt.
@@ -33,7 +33,7 @@ COSMAC-VIP|boot0.rom|COSMAC-VIP/boot0.rom|512|acaa27327d868fded325f212ee97850a
 COSMAC-VIP|boot1.rom|COSMAC-VIP/boot1.rom|512|0590cecd0fe4fb3ba50e20762b70baa6
 CreatiVision|boot.rom|CreatiVision/boot.rom|16384|4dfadfb1158f84e2df2b85b13f303986
 FM-7|boot.rom|FM-7/boot.rom|131072|a330817f8f7ced752a7bcc8dfba8fd2e
-FM-7|boot1.rom|FM-7/boot1.rom|131072|513893d316e2b45493c6306aca657239
+FM-7|boot1.rom|FM-7/boot1.rom|196608|ca6ec60febc9003eb079923bea694d02
 Gamate|boot.rom|Gamate/boot.rom|4096|ef67993a94503c4b7798b5901c7dda52
 GAMEBOY|boot1.rom|GAMEBOY/boot1.rom|2304|dbfce9db9deaa2567f6a84fde55f9680
 GameCom|boot.rom|GameCom/boot.rom|262144|3f2178d717dd309ed7424d49ef92987f
@@ -53,6 +53,7 @@ Interact|boot.rom|Interact/boot.rom|2048|aa9fb0e9697a009dfb9d876351dd8f48
 Jaguar|boot.rom|Jaguar/boot.rom|131072|6e844759720226e58d55ecaf33608a13
 Jaguar|boot1.rom|Jaguar/boot1.rom|262144|18f0741bdb8bb9b6bb99393cb90426a2
 Jaguar|boot2.rom|Jaguar/boot2.rom|131072|4af00f1c26898cf04585e1693d25faba
+Laser500|boot.rom|Laser500/boot.rom|32768|9d5ee22527ff1a845214761d31a3b89a
 Loopy|boot0.rom|Loopy/boot0.rom|32768|d527e3ed1bf9bd0661154c202a65c5bd
 Loopy|boot1.rom|Loopy/boot1.rom|524288|c0f1c899c9ca098663d046d60779711d
 MacLC|boot0.rom|MacLC/boot0.rom|524288|d873ea4ccdede773660787d9261ff267
@@ -81,6 +82,8 @@ NeoGeo-CD|top-sp1.bin|NeoGeo-CD/top-sp1.bin|524288|122aee210324c72e8a11116e6ef9c
 NES|boot0.rom|NES/boot0.rom|8192|ca30b50f880eb660a320674ed365ef7a
 NGPC|boot0.rom|NGPC/boot0.rom|65536|3655aacebb43a963607d4cf821fc1301
 NGPC|boot1.rom|NGPC/boot1.rom|65536|d87d876c4391935c9d48ef352a3ff02d
+P2000T|boot0.rom|P2000T/boot0.rom|4096|2a9c5b22537738b66f4e619734318c15
+P2000T|boot1.rom|P2000T/boot1.rom|16384|2191811aa64f8e7f273ce0f462374728
 Pasopia7|boot.rom|Pasopia7/boot.rom|53248|a6f6ec3e507e4058baf54bce4fdb37f5
 Pasopia7|boot1.rom|Pasopia7/boot1.rom|34816|8868938d294bdbf9cf482d447fe352da
 Pasopia7|boot2.rom|Pasopia7/boot2.rom|131072|00d4413007d66b30941245ceeff9dccd
@@ -92,6 +95,7 @@ PC8001|boot.rom|PC8001/boot.rom|28672|39cb2aef90f58ffafb4102f2f84a2bda
 PC8001|boot1.rom|PC8001/boot1.rom|163840|5b6a8c13cd5e9cf21221829a2b4b3295
 PC8001|boot2.rom|PC8001/boot2.rom|262144|9a855f1d4714892c2db501225399d50a
 PC8801|boot.rom|PC8801/boot.rom|393216|9f3ec09d19a0768f01fdbf2826ed3253
+PCFX|boot.rom|PCFX/boot.rom|1048576|8eedd3db0d1a3ba496d8f4ce3433bc63
 Pippin|boot.rom|Pippin/boot.rom|4194304|a52528e9ce8c35df485ebaa8000bfc93
 PocketChallengeV2|boot.rom|PocketChallengeV2/boot.rom|4096|54b915694731cc22e07d3fb8a00ee2db
 PocketChallengeV2|boot1.rom|PocketChallengeV2/boot1.rom|8192|880893bd5a7d53fff826bd76a83d566e

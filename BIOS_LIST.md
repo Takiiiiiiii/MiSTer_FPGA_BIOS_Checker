@@ -1,13 +1,13 @@
 # MiSTer FPGA BIOS List
 
-_Generated 2026-11-23 from [ajgowans/BiosDB_MiSTer](https://github.com/ajgowans/BiosDB_MiSTer) @ 2026-11-23_
+_Generated 2026-11-30 from [ajgowans/BiosDB_MiSTer](https://github.com/ajgowans/BiosDB_MiSTer) @ 2026-11-30_
 
 ## Summary
 
-- **117** total entries across **58** cores
-- 117 from BiosDB upstream
+- **121** total entries across **61** cores
+- 121 from BiosDB upstream
 - 0 flagged gap entries (needs community-verified hash)
-- 89 entries have a mirror in [retrobios](https://github.com/Abdess/retrobios) (2nd download source)
+- 88 entries have a mirror in [retrobios](https://github.com/Abdess/retrobios) (2nd download source)
 
 ## How to use
 
@@ -113,7 +113,7 @@ Target directory: `/media/fat/games/FM-7/`
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
 | `boot.rom` | 131,072 | `a330817f8f7ced752a7bcc8dfba8fd2e` | [archive.org](https://archive.org/download/mister_bios_db/FM7.zip/boot.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Fujitsu/FM-7/boot.rom) |
-| `boot1.rom` | 131,072 | `513893d316e2b45493c6306aca657239` | [archive.org](https://archive.org/download/mister_bios_db/FM7.zip/boot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Fujitsu/FM-7/boot1.rom) |
+| `boot1.rom` | 196,608 | `ca6ec60febc9003eb079923bea694d02` | [archive.org](https://archive.org/download/mister_bios_db/FM7.zip/boot1.rom) |
 
 ### Gamate
 
@@ -217,6 +217,14 @@ Target directory: `/media/fat/games/Jaguar/`
 | `boot.rom` | 131,072 | `6e844759720226e58d55ecaf33608a13` | [archive.org](https://archive.org/download/mister_bios_db/Jaguar.zip/Jaguar%2Fboot.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Atari/Jaguar/boot.rom) |
 | `boot1.rom` | 262,144 | `18f0741bdb8bb9b6bb99393cb90426a2` | [archive.org](https://archive.org/download/mister_bios_db/Jaguar.zip/Jaguar%2Fboot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Atari/Jaguar/boot1.rom) |
 | `boot2.rom` | 131,072 | `4af00f1c26898cf04585e1693d25faba` | [archive.org](https://archive.org/download/mister_bios_db/Jaguar.zip/Jaguar%2Fboot2.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Atari/Jaguar/boot2.rom) |
+
+### Laser500
+
+Target directory: `/media/fat/games/Laser500/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 32,768 | `9d5ee22527ff1a845214761d31a3b89a` | [archive.org](https://archive.org/download/mister_bios_db/Laser500.zip/boot.rom) |
 
 ### Loopy
 
@@ -323,6 +331,15 @@ Target directory: `/media/fat/games/NGPC/`
 | `boot0.rom` | 65,536 | `3655aacebb43a963607d4cf821fc1301` | [archive.org](https://archive.org/download/mister_bios_db/NGPC.zip/boot0.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/SNK/Neo%20Geo%20Pocket/SNK%20Neo-Geo%20Pocket%20Color%20BIOS%20%281999%29%28SNK%29%28en-ja%29.bin) |
 | `boot1.rom` | 65,536 | `d87d876c4391935c9d48ef352a3ff02d` | [archive.org](https://archive.org/download/mister_bios_db/NGPC.zip/boot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/SNK/Neo%20Geo%20Pocket/SNK%20Neo-Geo%20Pocket%20BIOS%20%281998%29%28SNK%29%28en-ja%29.bin) |
 
+### P2000T
+
+Target directory: `/media/fat/games/P2000T/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot0.rom` | 4,096 | `2a9c5b22537738b66f4e619734318c15` | [archive.org](https://archive.org/download/mister_bios_db/P2000T.zip/boot0.rom) |
+| `boot1.rom` | 16,384 | `2191811aa64f8e7f273ce0f462374728` | [archive.org](https://archive.org/download/mister_bios_db/P2000T.zip/boot1.rom) |
+
 ### Pasopia7
 
 Target directory: `/media/fat/games/Pasopia7/`
@@ -361,6 +378,14 @@ Target directory: `/media/fat/games/PC8801/`
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
 | `boot.rom` | 393,216 | `9f3ec09d19a0768f01fdbf2826ed3253` | [archive.org](https://archive.org/download/mister_bios_db/PC88.zip/boot.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/NEC/PC-88/boot.rom) |
+
+### PCFX
+
+Target directory: `/media/fat/games/PCFX/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 1,048,576 | `8eedd3db0d1a3ba496d8f4ce3433bc63` | [archive.org](https://archive.org/download/mister_bios_db/PCFX.zip/boot.rom) |
 
 ### Pippin
 
@@ -404,7 +429,7 @@ Target directory: `/media/fat/games/Saturn/`
 
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
-| `boot.rom` | 524,288 | `0306c0e408d6682dd2d86324bd4ac661` | [archive.org](https://archive.org/download/mister_bios_db/Saturn.zip/Saturn%2FBios%20GameNavi%20HiSaturn%201.03.bin)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sega/Saturn/.variants/hisaturn_v103.bin) |
+| `boot.rom` | 524,288 | `0306c0e408d6682dd2d86324bd4ac661` | [archive.org](https://archive.org/download/mister_bios_db/Saturn.zip/Saturn%2FBios%20GameNavi%20HiSaturn%201.03.bin)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sega/Saturn/.variants/hisaturn_v103.bin.0306c0e4) |
 
 ### SC3000
 
