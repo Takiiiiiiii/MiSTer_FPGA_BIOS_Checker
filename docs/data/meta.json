@@ -1,17 +1,17 @@
 {
-  "generated": "2026-11-30T18:38:48.471187+00:00",
+  "generated": "2026-12-07T18:43:34.874496+00:00",
   "upstream_source": "https://raw.githubusercontent.com/ajgowans/BiosDB_MiSTer/db/bios_db.json.zip",
-  "upstream_timestamp": 1796052374,
-  "upstream_iso": "2026-11-30T15:26:14+00:00",
+  "upstream_timestamp": 1796397405,
+  "upstream_iso": "2026-12-04T15:16:45+00:00",
   "retrobios_source": "https://raw.githubusercontent.com/Abdess/retrobios/main/database.json",
   "retrobios_generated_at": "2026-11-24T10:38:35Z",
   "retrobios_total_files": 22235,
   "counts": {
-    "total": 121,
+    "total": 136,
     "by_source": {
-      "biosdb": 121
+      "biosdb": 136
     },
-    "cores": 61,
-    "retrobios_matched": 88
+    "cores": 70,
+    "retrobios_matched": 89
   }
 }

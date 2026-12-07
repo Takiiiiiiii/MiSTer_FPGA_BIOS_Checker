@@ -1,6 +1,6 @@
 #!/bin/sh
 # check_bios.sh - MiSTer BIOS scanner
-# 121 BIOS entries, last updated 2026-11-30
+# 136 BIOS entries, last updated 2026-12-07
 #
 # Checks your MiSTer SD card for missing or mismatched BIOS files
 # and writes a report to /media/fat/bios_report.txt.
@@ -26,12 +26,18 @@ Casio_PV-2000|boot0.rom|Casio_PV-2000/boot0.rom|16384|558540c5c6f776d88a897f2f3b
 CD-i|boot0.rom|CD-i/boot0.rom|524288|ac0d468be366779c9df633be98da250a
 CD-i|boot1.rom|CD-i/boot1.rom|8192|3d20cf7550f1b723158b42a1fd5bac62
 CD-i|boot2.rom|CD-i/boot2.rom|131072|9694c466f9b65c1990a81b7a6280546b
+CoCo2|boot0.rom|CoCo2/boot0.rom|16384|f5e679112e6336dc52f63590f3c31549
+CoCo2|boot1.rom|CoCo2/boot1.rom|16384|3420b96031078a4ef408cad7bf21a33f
+CoCo2|boot2.rom|CoCo2/boot2.rom|32768|09ae1c1b06b1191497c0cfe8d6feb5a6
+CoCo2|boot3.rom|CoCo2/boot3.rom|24576|01fab1819c212cf509eed605d66d9941
 COCO3|boot0.rom|COCO3/boot0.rom|32768|7233c6c429f3ce1c7392f28a933e0b6f
 COCO3|boot1.rom|COCO3/boot1.rom|8192|8cab28f4b7311b8df63c07bb3b59bfd5
 COCO3|boot2.rom|COCO3/boot2.rom|8192|171fb7a5d3b808565295b45c773abaaf
 COSMAC-VIP|boot0.rom|COSMAC-VIP/boot0.rom|512|acaa27327d868fded325f212ee97850a
 COSMAC-VIP|boot1.rom|COSMAC-VIP/boot1.rom|512|0590cecd0fe4fb3ba50e20762b70baa6
 CreatiVision|boot.rom|CreatiVision/boot.rom|16384|4dfadfb1158f84e2df2b85b13f303986
+EXL100|boot.rom|EXL100/boot.rom|144896|3545099cec8ce7d5dfc28ccc2f542022
+EXL100|boot2.vhd|EXL100/boot2.vhd|16384|ce338fe6899778aacfc28414f2d9498b
 FM-7|boot.rom|FM-7/boot.rom|131072|a330817f8f7ced752a7bcc8dfba8fd2e
 FM-7|boot1.rom|FM-7/boot1.rom|196608|ca6ec60febc9003eb079923bea694d02
 Gamate|boot.rom|Gamate/boot.rom|4096|ef67993a94503c4b7798b5901c7dda52
@@ -40,6 +46,7 @@ GameCom|boot.rom|GameCom/boot.rom|262144|3f2178d717dd309ed7424d49ef92987f
 GameKing|boot.rom|GameKing/boot.rom|524288|1c7e3cb2df4af8ce3eff187c4155d1a7
 GBA|boot.rom|GBA/boot.rom|16384|a860e8c0b6d573d191e4ec7db1b1e4f6
 Geneve|boot.rom|Geneve/boot.rom|655360|5516979f7d7a92996477df6ff7134d90
+Hector|boot.rom|Hector/boot.rom|163840|6ae4781c9ffd9d235a05847abce62d50
 HP9K385|boot0.rom|HP9K385/boot0.rom|131072|10f0c799ea37f6234d844cd18fa51c30
 HP9K385|boot1.rom|HP9K385/boot1.rom|32768|7dc57481e2a6c776db325f55cbac81c6
 HP9K385|boot2.rom|HP9K385/boot2.rom|2048|ac077ce26051c558c57f09dbd204f878
@@ -57,6 +64,7 @@ Laser500|boot.rom|Laser500/boot.rom|32768|9d5ee22527ff1a845214761d31a3b89a
 Loopy|boot0.rom|Loopy/boot0.rom|32768|d527e3ed1bf9bd0661154c202a65c5bd
 Loopy|boot1.rom|Loopy/boot1.rom|524288|c0f1c899c9ca098663d046d60779711d
 MacLC|boot0.rom|MacLC/boot0.rom|524288|d873ea4ccdede773660787d9261ff267
+MacQuadra800|boot0.rom|MacQuadra800/boot0.rom|1048576|94017d3dd800f1ac5aed2e10462fcd45
 Marty|mrom.m36|Marty/mrom.m36|2097152|2ea2d6e18a6ec4cae998be5599fa69de
 Marty|mrom.m37|Marty/mrom.m37|2097152|609d6356ac4b950238339772199266ce
 MegaCD|boot.rom|MegaCD/boot.rom|131072|14db9657bbaa6fbb9249752424dc0ce4
@@ -82,8 +90,10 @@ NeoGeo-CD|top-sp1.bin|NeoGeo-CD/top-sp1.bin|524288|122aee210324c72e8a11116e6ef9c
 NES|boot0.rom|NES/boot0.rom|8192|ca30b50f880eb660a320674ed365ef7a
 NGPC|boot0.rom|NGPC/boot0.rom|65536|3655aacebb43a963607d4cf821fc1301
 NGPC|boot1.rom|NGPC/boot1.rom|65536|d87d876c4391935c9d48ef352a3ff02d
+Osborne|boot0.rom|Osborne/boot0.rom|4096|6d7e15506677957c38af477c5c716269
 P2000T|boot0.rom|P2000T/boot0.rom|4096|2a9c5b22537738b66f4e619734318c15
 P2000T|boot1.rom|P2000T/boot1.rom|16384|2191811aa64f8e7f273ce0f462374728
+P2000T|boot2.rom|P2000T/boot2.rom|3072|1f3464d4ed305794b57a8bbbb361afcf
 Pasopia7|boot.rom|Pasopia7/boot.rom|53248|a6f6ec3e507e4058baf54bce4fdb37f5
 Pasopia7|boot1.rom|Pasopia7/boot1.rom|34816|8868938d294bdbf9cf482d447fe352da
 Pasopia7|boot2.rom|Pasopia7/boot2.rom|131072|00d4413007d66b30941245ceeff9dccd
@@ -110,6 +120,7 @@ SC3000|boot1.rom|SC3000/boot1.rom|16384|cba9c69675bb921aa07050fd2a2dbecb
 SCV|boot.rom|SCV/boot.rom|6144|b596975be2e0360232bbeb1e492ab873
 SGB|Super Game Boy 2.sfc|SGB/Super Game Boy 2.sfc|524288|8ecd73eb4edf7ed7e81aef1be80031d5
 SGB|Super Game Boy.sfc|SGB/Super Game Boy.sfc|262144|b15ddb15721c657d82c5bab6db982ee9
+SGIIndy|boot.rom|SGIIndy/boot.rom|524288|11bb4acd64fb7c79c985d3d09390668b
 SharpX1|boot.rom|SharpX1/boot.rom|36864|a028f990cd1f4dbaa72ed8da771916be
 SharpX1|boot1.rom|SharpX1/boot1.rom|8192|ba7285001eed1ba235ed6de199cf4cb5
 SharpX1|boot2.rom|SharpX1/boot2.rom|4096|eeeea1cd29c6e0e8b094790ae969bfa7
@@ -122,6 +133,10 @@ Studio-II|boot2.rom|Studio-II/boot2.rom|4096|849a484aa4b2784ece5c35c39d9d51a8
 Studio-II|boot3.rom|Studio-II/boot3.rom|2048|aeec6fe3934481e20eb7db6d5ff56a54
 Studio-II|chip8.bin|Studio-II/chip8.bin|768|9f037435b6721be9ee91dc93293e52ce
 Studio-II|openstudio2.bin|Studio-II/openstudio2.bin|2048|000d3330df9fcf05a009fd428efecdce
+Sun-2|boot0.rom|Sun-2/boot0.rom|32768|7c3c88f21e215bb41c88abd8b70e2d9e
+Sun-3|boot0.rom|Sun-3/boot0.rom|65536|b28fad5cdf2ed937cfa87d8808514b40
+SunSparcStation|boot.rom|SunSparcStation/boot.rom|398064|72d937eaa78917a72d15a073d141b526
+SunSparcStation|SunOBP.rom|SunSparcStation/SunOBP.rom|524288|910bd7306fcec38361fc4c3a2be50fa0
 SuperAcan|boot0.rom|SuperAcan/boot0.rom|4096|53c4343e062bb3b337370bbb58e64d16
 SuperAcan|boot1.rom|SuperAcan/boot1.rom|8192|c5bab9c8148578cda8a7bc6098e7fb52
 SuperAcan|boot2.rom|SuperAcan/boot2.rom|8192|3938e12dae1845046b3f2fa023a6a56a

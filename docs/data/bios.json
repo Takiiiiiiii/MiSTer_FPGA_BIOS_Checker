@@ -175,6 +175,64 @@
       "retrobios_name": "vmpega_split.rom"
     },
     {
+      "core": "CoCo2",
+      "filename": "boot0.rom",
+      "target_path": "games/CoCo2/boot0.rom",
+      "size": 16384,
+      "md5": "f5e679112e6336dc52f63590f3c31549",
+      "url": "https://archive.org/download/mister_bios_db/CoCo2.zip/boot0.rom",
+      "tags": [
+        "coco2"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "CoCo2",
+      "filename": "boot1.rom",
+      "target_path": "games/CoCo2/boot1.rom",
+      "size": 16384,
+      "md5": "3420b96031078a4ef408cad7bf21a33f",
+      "url": "https://archive.org/download/mister_bios_db/CoCo2.zip/boot1.rom",
+      "tags": [
+        "coco2"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog",
+      "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Dragon/Dragon/d32.rom",
+      "retrobios_name": "d32.rom"
+    },
+    {
+      "core": "CoCo2",
+      "filename": "boot2.rom",
+      "target_path": "games/CoCo2/boot2.rom",
+      "size": 32768,
+      "md5": "09ae1c1b06b1191497c0cfe8d6feb5a6",
+      "url": "https://archive.org/download/mister_bios_db/CoCo2.zip/boot2.rom",
+      "tags": [
+        "coco2"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "CoCo2",
+      "filename": "boot3.rom",
+      "target_path": "games/CoCo2/boot3.rom",
+      "size": 24576,
+      "md5": "01fab1819c212cf509eed605d66d9941",
+      "url": "https://archive.org/download/mister_bios_db/CoCo2.zip/boot3.rom",
+      "tags": [
+        "coco2"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
       "core": "COCO3",
       "filename": "boot0.rom",
       "target_path": "games/COCO3/boot0.rom",
@@ -265,6 +323,34 @@
       "status": "catalog",
       "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/VTech/CreatiVision/laser2001.rom",
       "retrobios_name": "laser2001.rom"
+    },
+    {
+      "core": "EXL100",
+      "filename": "boot.rom",
+      "target_path": "games/EXL100/boot.rom",
+      "size": 144896,
+      "md5": "3545099cec8ce7d5dfc28ccc2f542022",
+      "url": "https://archive.org/download/mister_bios_db/EXL100.zip/boot.rom",
+      "tags": [
+        "exl100"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "EXL100",
+      "filename": "boot2.vhd",
+      "target_path": "games/EXL100/boot2.vhd",
+      "size": 16384,
+      "md5": "ce338fe6899778aacfc28414f2d9498b",
+      "url": "https://archive.org/download/mister_bios_db/EXL100.zip/boot2.vhd",
+      "tags": [
+        "exl100"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
     },
     {
       "core": "FM-7",
@@ -385,6 +471,20 @@
       "url": "https://archive.org/download/mister_bios_db/Geneve.zip/boot.rom",
       "tags": [
         "geneve"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "Hector",
+      "filename": "boot.rom",
+      "target_path": "games/Hector/boot.rom",
+      "size": 163840,
+      "md5": "6ae4781c9ffd9d235a05847abce62d50",
+      "url": "https://archive.org/download/mister_bios_db/Hector.zip/boot.rom",
+      "tags": [
+        "hector"
       ],
       "source": "biosdb",
       "notes": "",
@@ -643,6 +743,20 @@
       "url": "https://archive.org/download/mister_bios_db/MacLC.zip/MacLC%2Fboot0.rom",
       "tags": [
         "maclc"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "MacQuadra800",
+      "filename": "boot0.rom",
+      "target_path": "games/MacQuadra800/boot0.rom",
+      "size": 1048576,
+      "md5": "94017d3dd800f1ac5aed2e10462fcd45",
+      "url": "https://archive.org/download/mister_bios_db/MacQuadra800.zip/boot0.rom",
+      "tags": [
+        "macquadra800"
       ],
       "source": "biosdb",
       "notes": "",
@@ -1044,6 +1158,20 @@
       "retrobios_name": "SNK Neo-Geo Pocket BIOS (1998)(SNK)(en-ja).bin"
     },
     {
+      "core": "Osborne",
+      "filename": "boot0.rom",
+      "target_path": "games/Osborne/boot0.rom",
+      "size": 4096,
+      "md5": "6d7e15506677957c38af477c5c716269",
+      "url": "https://archive.org/download/mister_bios_db/osborne.zip/boot0.rom",
+      "tags": [
+        "osborne"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
       "core": "P2000T",
       "filename": "boot0.rom",
       "target_path": "games/P2000T/boot0.rom",
@@ -1064,6 +1192,20 @@
       "size": 16384,
       "md5": "2191811aa64f8e7f273ce0f462374728",
       "url": "https://archive.org/download/mister_bios_db/P2000T.zip/boot1.rom",
+      "tags": [
+        "p2000t"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "P2000T",
+      "filename": "boot2.rom",
+      "target_path": "games/P2000T/boot2.rom",
+      "size": 3072,
+      "md5": "1f3464d4ed305794b57a8bbbb361afcf",
+      "url": "https://archive.org/download/mister_bios_db/P2000T.zip/boot2.rom",
       "tags": [
         "p2000t"
       ],
@@ -1462,6 +1604,20 @@
       "retrobios_name": "program.rom"
     },
     {
+      "core": "SGIIndy",
+      "filename": "boot.rom",
+      "target_path": "games/SGIIndy/boot.rom",
+      "size": 524288,
+      "md5": "11bb4acd64fb7c79c985d3d09390668b",
+      "url": "https://archive.org/download/mister_bios_db/SGIIndy.zip/boot.rom",
+      "tags": [
+        "sgiindy"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
       "core": "SharpX1",
       "filename": "boot.rom",
       "target_path": "games/SharpX1/boot.rom",
@@ -1650,6 +1806,62 @@
       "status": "catalog",
       "retrobios_url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/RCA/Studio%20II/openstudio2.bin",
       "retrobios_name": "openstudio2.bin"
+    },
+    {
+      "core": "Sun-2",
+      "filename": "boot0.rom",
+      "target_path": "games/Sun-2/boot0.rom",
+      "size": 32768,
+      "md5": "7c3c88f21e215bb41c88abd8b70e2d9e",
+      "url": "https://archive.org/download/mister_bios_db/Sun-2.zip/boot0.rom",
+      "tags": [
+        "sun2"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "Sun-3",
+      "filename": "boot0.rom",
+      "target_path": "games/Sun-3/boot0.rom",
+      "size": 65536,
+      "md5": "b28fad5cdf2ed937cfa87d8808514b40",
+      "url": "https://archive.org/download/mister_bios_db/Sun-3.zip/boot0.rom",
+      "tags": [
+        "sun3"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "SunSparcStation",
+      "filename": "boot.rom",
+      "target_path": "games/SunSparcStation/boot.rom",
+      "size": 398064,
+      "md5": "72d937eaa78917a72d15a073d141b526",
+      "url": "https://archive.org/download/mister_bios_db/SunSparcStation.zip/boot.rom",
+      "tags": [
+        "sunsparcstation"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
+    },
+    {
+      "core": "SunSparcStation",
+      "filename": "SunOBP.rom",
+      "target_path": "games/SunSparcStation/SunOBP.rom",
+      "size": 524288,
+      "md5": "910bd7306fcec38361fc4c3a2be50fa0",
+      "url": "https://archive.org/download/mister_bios_db/SunSparcStation.zip/SunOBP.rom",
+      "tags": [
+        "sunsparcstation"
+      ],
+      "source": "biosdb",
+      "notes": "",
+      "status": "catalog"
     },
     {
       "core": "SuperAcan",

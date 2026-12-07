@@ -1,13 +1,13 @@
 # MiSTer FPGA BIOS List
 
-_Generated 2026-11-30 from [ajgowans/BiosDB_MiSTer](https://github.com/ajgowans/BiosDB_MiSTer) @ 2026-11-30_
+_Generated 2026-12-07 from [ajgowans/BiosDB_MiSTer](https://github.com/ajgowans/BiosDB_MiSTer) @ 2026-12-04_
 
 ## Summary
 
-- **121** total entries across **61** cores
-- 121 from BiosDB upstream
+- **136** total entries across **70** cores
+- 136 from BiosDB upstream
 - 0 flagged gap entries (needs community-verified hash)
-- 88 entries have a mirror in [retrobios](https://github.com/Abdess/retrobios) (2nd download source)
+- 89 entries have a mirror in [retrobios](https://github.com/Abdess/retrobios) (2nd download source)
 
 ## How to use
 
@@ -79,6 +79,17 @@ Target directory: `/media/fat/games/CD-i/`
 | `boot1.rom` | 8,192 | `3d20cf7550f1b723158b42a1fd5bac62` | [archive.org](https://archive.org/download/mister_bios_db/CD-i.zip/boot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Philips/CD-i/zx405042p__cdi_slave_2.0__b43t__zzmk9213.mc68hc705c8a_withtestrom.7206) |
 | `boot2.rom` | 131,072 | `9694c466f9b65c1990a81b7a6280546b` | [archive.org](https://archive.org/download/mister_bios_db/CD-i.zip/boot2.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Philips/CD-i/vmpega_split.rom) |
 
+### CoCo2
+
+Target directory: `/media/fat/games/CoCo2/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot0.rom` | 16,384 | `f5e679112e6336dc52f63590f3c31549` | [archive.org](https://archive.org/download/mister_bios_db/CoCo2.zip/boot0.rom) |
+| `boot1.rom` | 16,384 | `3420b96031078a4ef408cad7bf21a33f` | [archive.org](https://archive.org/download/mister_bios_db/CoCo2.zip/boot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Dragon/Dragon/d32.rom) |
+| `boot2.rom` | 32,768 | `09ae1c1b06b1191497c0cfe8d6feb5a6` | [archive.org](https://archive.org/download/mister_bios_db/CoCo2.zip/boot2.rom) |
+| `boot3.rom` | 24,576 | `01fab1819c212cf509eed605d66d9941` | [archive.org](https://archive.org/download/mister_bios_db/CoCo2.zip/boot3.rom) |
+
 ### COCO3
 
 Target directory: `/media/fat/games/COCO3/`
@@ -105,6 +116,15 @@ Target directory: `/media/fat/games/CreatiVision/`
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
 | `boot.rom` | 16,384 | `4dfadfb1158f84e2df2b85b13f303986` | [archive.org](https://archive.org/download/mister_bios_db/CreatiVision.zip/Laser_2001_Bootrom.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/VTech/CreatiVision/laser2001.rom) |
+
+### EXL100
+
+Target directory: `/media/fat/games/EXL100/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 144,896 | `3545099cec8ce7d5dfc28ccc2f542022` | [archive.org](https://archive.org/download/mister_bios_db/EXL100.zip/boot.rom) |
+| `boot2.vhd` | 16,384 | `ce338fe6899778aacfc28414f2d9498b` | [archive.org](https://archive.org/download/mister_bios_db/EXL100.zip/boot2.vhd) |
 
 ### FM-7
 
@@ -162,6 +182,14 @@ Target directory: `/media/fat/games/Geneve/`
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
 | `boot.rom` | 655,360 | `5516979f7d7a92996477df6ff7134d90` | [archive.org](https://archive.org/download/mister_bios_db/Geneve.zip/boot.rom) |
+
+### Hector
+
+Target directory: `/media/fat/games/Hector/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 163,840 | `6ae4781c9ffd9d235a05847abce62d50` | [archive.org](https://archive.org/download/mister_bios_db/Hector.zip/boot.rom) |
 
 ### HP9K385
 
@@ -242,6 +270,14 @@ Target directory: `/media/fat/games/MacLC/`
 | File | Size | MD5 | Notes |
 |---|---:|---|---|
 | `boot0.rom` | 524,288 | `d873ea4ccdede773660787d9261ff267` | [archive.org](https://archive.org/download/mister_bios_db/MacLC.zip/MacLC%2Fboot0.rom) |
+
+### MacQuadra800
+
+Target directory: `/media/fat/games/MacQuadra800/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot0.rom` | 1,048,576 | `94017d3dd800f1ac5aed2e10462fcd45` | [archive.org](https://archive.org/download/mister_bios_db/MacQuadra800.zip/boot0.rom) |
 
 ### Marty
 
@@ -331,6 +367,14 @@ Target directory: `/media/fat/games/NGPC/`
 | `boot0.rom` | 65,536 | `3655aacebb43a963607d4cf821fc1301` | [archive.org](https://archive.org/download/mister_bios_db/NGPC.zip/boot0.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/SNK/Neo%20Geo%20Pocket/SNK%20Neo-Geo%20Pocket%20Color%20BIOS%20%281999%29%28SNK%29%28en-ja%29.bin) |
 | `boot1.rom` | 65,536 | `d87d876c4391935c9d48ef352a3ff02d` | [archive.org](https://archive.org/download/mister_bios_db/NGPC.zip/boot1.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/SNK/Neo%20Geo%20Pocket/SNK%20Neo-Geo%20Pocket%20BIOS%20%281998%29%28SNK%29%28en-ja%29.bin) |
 
+### Osborne
+
+Target directory: `/media/fat/games/Osborne/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot0.rom` | 4,096 | `6d7e15506677957c38af477c5c716269` | [archive.org](https://archive.org/download/mister_bios_db/osborne.zip/boot0.rom) |
+
 ### P2000T
 
 Target directory: `/media/fat/games/P2000T/`
@@ -339,6 +383,7 @@ Target directory: `/media/fat/games/P2000T/`
 |---|---:|---|---|
 | `boot0.rom` | 4,096 | `2a9c5b22537738b66f4e619734318c15` | [archive.org](https://archive.org/download/mister_bios_db/P2000T.zip/boot0.rom) |
 | `boot1.rom` | 16,384 | `2191811aa64f8e7f273ce0f462374728` | [archive.org](https://archive.org/download/mister_bios_db/P2000T.zip/boot1.rom) |
+| `boot2.rom` | 3,072 | `1f3464d4ed305794b57a8bbbb361afcf` | [archive.org](https://archive.org/download/mister_bios_db/P2000T.zip/boot2.rom) |
 
 ### Pasopia7
 
@@ -457,6 +502,14 @@ Target directory: `/media/fat/games/SGB/`
 | `Super Game Boy 2.sfc` | 524,288 | `8ecd73eb4edf7ed7e81aef1be80031d5` | [archive.org](https://archive.org/download/mister_bios_db/SGB.zip/SGB2.sfc)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Nintendo/Super%20Game%20Boy/SGB2.sfc/program.rom) |
 | `Super Game Boy.sfc` | 262,144 | `b15ddb15721c657d82c5bab6db982ee9` | [archive.org](https://archive.org/download/mister_bios_db/SGB.zip/SGB1.sfc)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Nintendo/Super%20Game%20Boy/SGB1.sfc/program.rom) |
 
+### SGIIndy
+
+Target directory: `/media/fat/games/SGIIndy/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 524,288 | `11bb4acd64fb7c79c985d3d09390668b` | [archive.org](https://archive.org/download/mister_bios_db/SGIIndy.zip/boot.rom) |
+
 ### SharpX1
 
 Target directory: `/media/fat/games/SharpX1/`
@@ -496,6 +549,31 @@ Target directory: `/media/fat/games/Studio-II/`
 | `boot3.rom` | 2,048 | `aeec6fe3934481e20eb7db6d5ff56a54` | [archive.org](https://archive.org/download/mister_bios_db/Studio-II.zip/boot3.rom)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/RCA/Studio%20II/boot3.rom) |
 | `chip8.bin` | 768 | `9f037435b6721be9ee91dc93293e52ce` | [archive.org](https://archive.org/download/mister_bios_db/Studio-II.zip/chip8.bin)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/RCA/Studio%20II/boot4.rom) |
 | `openstudio2.bin` | 2,048 | `000d3330df9fcf05a009fd428efecdce` | [archive.org](https://archive.org/download/mister_bios_db/Studio-II.zip/openstudio2.bin)<br>[retrobios](https://raw.githubusercontent.com/Abdess/retrobios/main/bios/RCA/Studio%20II/openstudio2.bin) |
+
+### Sun-2
+
+Target directory: `/media/fat/games/Sun-2/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot0.rom` | 32,768 | `7c3c88f21e215bb41c88abd8b70e2d9e` | [archive.org](https://archive.org/download/mister_bios_db/Sun-2.zip/boot0.rom) |
+
+### Sun-3
+
+Target directory: `/media/fat/games/Sun-3/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot0.rom` | 65,536 | `b28fad5cdf2ed937cfa87d8808514b40` | [archive.org](https://archive.org/download/mister_bios_db/Sun-3.zip/boot0.rom) |
+
+### SunSparcStation
+
+Target directory: `/media/fat/games/SunSparcStation/`
+
+| File | Size | MD5 | Notes |
+|---|---:|---|---|
+| `boot.rom` | 398,064 | `72d937eaa78917a72d15a073d141b526` | [archive.org](https://archive.org/download/mister_bios_db/SunSparcStation.zip/boot.rom) |
+| `SunOBP.rom` | 524,288 | `910bd7306fcec38361fc4c3a2be50fa0` | [archive.org](https://archive.org/download/mister_bios_db/SunSparcStation.zip/SunOBP.rom) |
 
 ### SuperAcan
 
